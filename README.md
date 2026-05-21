@@ -1,5 +1,5 @@
 
-# Hello-world com react
+# Hello-world com React
 
 Projeto realizado para entrega em aula do curso de Análise e Desenvolvimento de Sistemas ULBRA.
 
